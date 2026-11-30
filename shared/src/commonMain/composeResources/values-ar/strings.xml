@@ -22,8 +22,7 @@
     <string name="collections">المجموعات</string>
     <string name="donation">تبرع</string>
     <string name="donation_text"><![CDATA[اختياري ومقدَّر. بلا إعلانات ولا ضغط. كل المجد لله.]]></string>
-    <string name="donate_button">تبرع</string>
-    <string name="donate_message"><![CDATA[إن كان هذا مفيدًا وتريد شكرًا: paypal.me/domvgreco]]></string>
+    <string name="donate_button">التبرع</string>
     <string name="language">اللغة</string>
     <string name="language_system">افتراضي النظام</string>
     <string name="bible_version">نسخة الكتاب المقدس</string>
@@ -98,6 +97,7 @@
     <string name="version_label">الإصدار %1$s</string>
     <string name="rate_app">قيّم هذا التطبيق</string>
     <string name="share_app">شارك هذا التطبيق</string>
+    <string name="ministry_link">تفضلوا بزيارة موقع خدمتنا</string>
     <string name="study_reference">دراسة &amp; مرجع</string>
     <string name="continue_reading">متابعة القراءة</string>
     <string name="saved_items">الإشارات المرجعية والآيات المحفوظة</string>

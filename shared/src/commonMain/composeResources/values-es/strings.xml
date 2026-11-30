@@ -23,7 +23,6 @@
     <string name="donation">Donación</string>
     <string name="donation_text"><![CDATA[Opcional y apreciada. Sin anuncios. Sin presión. Toda la gloria a Dios.]]></string>
     <string name="donate_button">Donar</string>
-    <string name="donate_message"><![CDATA[Si esto te ayudó y quieres dar las gracias: paypal.me/domvgreco]]></string>
     <string name="language">Idioma</string>
     <string name="language_system">Predeterminado del sistema</string>
     <string name="bible_version">Versión bíblica</string>
@@ -98,6 +97,7 @@
     <string name="version_label">Versión %1$s</string>
     <string name="rate_app">Calificar esta app</string>
     <string name="share_app">Compartir esta app</string>
+    <string name="ministry_link">Conozca nuestro ministerio</string>
     <string name="study_reference">Estudio &amp; referencia</string>
     <string name="continue_reading">Continuar leyendo</string>
     <string name="saved_items">Marcadores &amp; versículos guardados</string>

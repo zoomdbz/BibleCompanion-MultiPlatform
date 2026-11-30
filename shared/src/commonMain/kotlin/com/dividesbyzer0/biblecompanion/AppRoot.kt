@@ -74,6 +74,7 @@ import androidx.compose.material.icons.filled.ExpandMore
 import androidx.compose.material.icons.automirrored.filled.EventNote
 import androidx.compose.material.icons.automirrored.filled.Label
 import androidx.compose.material.icons.filled.FamilyRestroom
+import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.FormatColorFill
 import androidx.compose.material.icons.filled.Gavel
 import androidx.compose.material.icons.filled.HistoryEdu
@@ -82,6 +83,7 @@ import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.PushPin
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
@@ -6551,6 +6553,15 @@ fun SettingsScreen(prefs: PrefsState, repo: PrefsRepo, onBack: () -> Unit) {
         Spacer(Modifier.width(8.dp))
         Text(stringResource(Res.string.share_app))
       }
+
+      // Donate is Android-only by design; iOS shows no donation control.
+      if (!isApplePlatform) {
+        OutlinedButton(onClick = { platformOpenUrl(ctx, "https://wordinlight.org/donate") }) {
+          Icon(Icons.Filled.Favorite, contentDescription = null, modifier = Modifier.size(18.dp))
+          Spacer(Modifier.width(8.dp))
+          Text(stringResource(Res.string.donate_button))
+        }
+      }
     }
     }
   }
@@ -6754,6 +6765,13 @@ fun AboutScreen(appLanguage: String, onBack: () -> Unit) {
         Icon(Icons.Filled.Share, contentDescription = null, modifier = Modifier.size(18.dp))
         Spacer(Modifier.width(8.dp))
         Text(stringResource(Res.string.share_app))
+      }
+
+      // Ministry website, both platforms
+      OutlinedButton(onClick = { platformOpenUrl(ctx, "https://wordinlight.org/") }) {
+        Icon(Icons.Filled.Public, contentDescription = null, modifier = Modifier.size(18.dp))
+        Spacer(Modifier.width(8.dp))
+        Text(stringResource(Res.string.ministry_link))
       }
     }
   }

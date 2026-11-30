@@ -23,7 +23,6 @@
     <string name="donation">Don</string>
     <string name="donation_text"><![CDATA[Facultatif et apprécié. Sans publicité. Aucune pression. Toute la gloire à Dieu.]]></string>
     <string name="donate_button">Faire un don</string>
-    <string name="donate_message"><![CDATA[Si cela vous a aidé et que vous souhaitez dire merci : paypal.me/domvgreco]]></string>
     <string name="language">Langue</string>
     <string name="language_system">Par défaut du système</string>
     <string name="bible_version">Version de la Bible</string>
@@ -99,6 +98,7 @@
     <string name="version_label">Version %1$s</string>
     <string name="rate_app">Noter cette app</string>
     <string name="share_app">Partager cette app</string>
+    <string name="ministry_link">Découvrez notre ministère</string>
     <string name="study_reference">Étude &amp; référence</string>
     <string name="continue_reading">Continuer la lecture</string>
     <string name="saved_items">Signets &amp; versets sauvegardés</string>

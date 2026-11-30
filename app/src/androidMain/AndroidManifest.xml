@@ -13,9 +13,6 @@
     <package android:name="com.sirma.mobile.bible.dev" />
     <package android:name="com.sirma.mobile.bible.beta" />
 
-    <!-- PayPal app for Donate deep link -->
-    <package android:name="com.paypal.android.p2pmobile" />
-
     <!-- Required for TextToSpeech on Android 11+ (package visibility) -->
     <intent>
       <action android:name="android.intent.action.TTS_SERVICE" />

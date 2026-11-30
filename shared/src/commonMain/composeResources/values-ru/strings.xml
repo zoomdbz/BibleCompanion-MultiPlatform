@@ -23,7 +23,6 @@
     <string name="donation">Пожертвование</string>
     <string name="donation_text"><![CDATA[По желанию и ценится. Без рекламы. Без давления. Вся слава Богу.]]></string>
     <string name="donate_button">Пожертвовать</string>
-    <string name="donate_message"><![CDATA[Если это помогло и вы хотите сказать спасибо: paypal.me/domvgreco]]></string>
     <string name="language">Язык</string>
     <string name="language_system">Системный по умолчанию</string>
     <string name="bible_version">Перевод Библии</string>
@@ -98,6 +97,7 @@
     <string name="version_label">Версия %1$s</string>
     <string name="rate_app">Оценить приложение</string>
     <string name="share_app">Поделиться приложением</string>
+    <string name="ministry_link">Посетите сайт нашего служения</string>
     <string name="study_reference">Изучение &amp; справка</string>
     <string name="continue_reading">Продолжить чтение</string>
     <string name="saved_items">Закладки и сохранённые стихи</string>

@@ -22,8 +22,7 @@
     <string name="collections">コレクション</string>
     <string name="donation">寄付</string>
     <string name="donation_text">任意ですが感謝します。広告なし、圧力なし。すべての栄光を神に。</string>
-    <string name="donate_button">寄付する</string>
-    <string name="donate_message">役に立ったと思われたら感謝の気持ちとして：paypal.me/domvgreco</string>
+    <string name="donate_button">ご寄付はこちら</string>
     <string name="language">言語</string>
     <string name="language_system">システム既定</string>
     <string name="bible_version">聖書の版</string>
@@ -98,6 +97,7 @@
     <string name="version_label">バージョン %1$s</string>
     <string name="rate_app">このアプリを評価する</string>
     <string name="share_app">このアプリを共有する</string>
+    <string name="ministry_link">私たちのミニストリーをご覧ください</string>
     <string name="study_reference">学び &amp; 参照</string>
     <string name="continue_reading">読み続ける</string>
     <string name="saved_items">ブックマークと保存した聖句</string>

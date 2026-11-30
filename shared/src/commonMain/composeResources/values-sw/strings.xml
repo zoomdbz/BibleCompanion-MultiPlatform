@@ -54,7 +54,6 @@
     <string name="donation">Mchango</string>
     <string name="donation_text">Ni hiari na tunashukuru. Hakuna matangazo. Hakuna shinikizo. Utukufu wote ni wa Mungu.</string>
     <string name="donate_button">Changia</string>
-    <string name="donate_message">Ikiwa programu hii imekusaidia na ungependa kutoa shukrani: paypal.me/domvgreco</string>
     <string name="language">Lugha</string>
     <string name="language_system">Chaguo-msingi la mfumo</string>
     <string name="bible_version">Toleo la Biblia</string>
@@ -124,6 +123,7 @@
     <string name="version_label">Toleo %1$s</string>
     <string name="rate_app">Kadiria programu hii</string>
     <string name="share_app">Shiriki programu hii</string>
+    <string name="ministry_link">Tafadhali tembelea huduma yetu</string>
 
     <!-- Study & Reference section -->
     <string name="study_reference">Kujifunza &amp; marejeo</string>

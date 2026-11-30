@@ -54,7 +54,6 @@
     <string name="donation">Donation</string>
     <string name="donation_text">Optional and appreciated. No ads. No pressure. All glory to God.</string>
     <string name="donate_button">Donate</string>
-    <string name="donate_message">If this helped you and you would like to say thanks: paypal.me/domvgreco</string>
     <string name="language">Language</string>
     <string name="language_system">System default</string>
     <string name="bible_version">Bible Version</string>
@@ -126,6 +125,7 @@
     <string name="version_label">Version %1$s</string>
     <string name="rate_app">Rate This App</string>
     <string name="share_app">Share This App</string>
+    <string name="ministry_link">Visit Our Ministry</string>
 
     <!-- Study & Reference section -->
     <string name="study_reference">Study &amp; Reference</string>

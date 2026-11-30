@@ -23,7 +23,6 @@
     <string name="donation">捐款</string>
     <string name="donation_text">自願且感謝。無廣告，無壓力。榮耀歸於上帝。</string>
     <string name="donate_button">捐款</string>
-    <string name="donate_message">若這對你有幫助並想致謝：paypal.me/domvgreco</string>
     <string name="language">語言</string>
     <string name="language_system">系統預設</string>
     <string name="bible_version">聖經版本</string>
@@ -98,6 +97,7 @@
     <string name="version_label">版本 %1$s</string>
     <string name="rate_app">為此應用程式評分</string>
     <string name="share_app">分享此應用程式</string>
+    <string name="ministry_link">認識我們的事工</string>
     <string name="study_reference">研讀 &amp; 參考</string>
     <string name="continue_reading">繼續閱讀</string>
     <string name="saved_items">書籤與已儲存經文</string>

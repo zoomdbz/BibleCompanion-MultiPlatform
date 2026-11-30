@@ -23,7 +23,6 @@
     <string name="donation">दान</string>
     <string name="donation_text">वैकल्पिक और सराहनीय। कोई विज्ञापन नहीं, कोई दबाव नहीं। सारी महिमा परमेश्वर को।</string>
     <string name="donate_button">दान करें</string>
-    <string name="donate_message"><![CDATA[यदि यह सहायक रहा और आप धन्यवाद कहना चाहते हैं: paypal.me/domvgreco]]></string>
     <string name="language">भाषा</string>
     <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
     <string name="bible_version">बाइबल संस्करण</string>
@@ -98,6 +97,7 @@
     <string name="version_label">संस्करण %1$s</string>
     <string name="rate_app">इस ऐप को रेट करें</string>
     <string name="share_app">इस ऐप को शेयर करें</string>
+    <string name="ministry_link">हमारी सेवकाई के बारे में जानें</string>
     <string name="study_reference">अध्ययन &amp; संदर्भ</string>
     <string name="continue_reading">पढ़ना जारी रखें</string>
     <string name="saved_items">बुकमार्क और सहेजे गए पद</string>
